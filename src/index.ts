@@ -1,3 +1,1 @@
-import { greet } from './greet';
-
-console.log(greet('World'));
+import './rate-limits';

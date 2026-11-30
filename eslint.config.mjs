@@ -12,8 +12,13 @@ export default tseslint.config(
     languageOptions: { globals: { ...globals.node } },
   },
   {
-    files: ['**/*.test.ts'],
+    files: ['**/*.spec.ts'],
     languageOptions: { globals: { ...globals.jest } },
   },
   prettier,
+  {
+    rules: {
+      indent: ['error', 2],
+    },
+  },
 );
